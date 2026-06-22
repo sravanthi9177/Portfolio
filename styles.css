@@ -1,0 +1,86 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  padding: 10px 20px;
+  overflow: hidden;
+}
+
+.logo {
+  color: red;
+  font-size: 24px;
+  float: left;
+}
+
+.nav-menu {
+  float: right;
+  margin-top: 10px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: inline-block;
+}
+
+.nav-menu a:hover {
+  background-color: #575757;
+}
+
+.main {
+  display: block;
+  margin: 20px;
+}
+
+.main-content {
+  width: 60%;
+  float: left;
+}
+
+.image {
+  width: 35%;
+  float: right;
+  text-align: center;
+}
+
+.image img {
+  width: 400px;
+  height:600px;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+h1 {
+  color: red;
+  font-size: 50px;
+}
+h3 {
+  font-size: xx-large;
+  color: red;
+}
+.para {
+  font-size:large;
+}
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons input {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.buttons input:hover {
+  background-color: darkred;
+}
+
